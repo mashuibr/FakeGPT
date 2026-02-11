@@ -11,10 +11,14 @@
   "dependencies": {
     "@ai-sdk/huggingface": "^1.0.30",
     "@ai-sdk/react": "^3.0.81",
+    "@radix-ui/react-avatar": "^1.1.10",
     "ai": "^6.0.79",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.538.0",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "tailwind-merge": "^2.5.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
