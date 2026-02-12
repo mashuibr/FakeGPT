@@ -42,7 +42,7 @@ const recentChats = [
 
 export function AppSidebar() {
   return (
-    <Sidebar collapsible="icon" variant="sidebar" className="border-r">
+    <Sidebar collapsible="icon" className="border-r">
       <SidebarHeader>
         <div className="flex items-center gap-2 px-2 pt-1">
           <div className="flex size-9 items-center justify-center rounded-2xl bg-zinc-900 text-xs font-semibold text-white">
